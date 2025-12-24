@@ -1,0 +1,11 @@
+{
+  "total_samples": 1086,
+  "positive_count": 391,
+  "negative_count": 82,
+  "neutral_count": 613,
+  "positive_percentage": 36.003683241252304,
+  "negative_percentage": 7.550644567219153,
+  "neutral_percentage": 56.44567219152854,
+  "average_polarity": 0.15180227634352098,
+  "polarity_std": 0.31922778974447574
+}
